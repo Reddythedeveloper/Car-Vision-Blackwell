@@ -1,0 +1,4 @@
+echo "__pycache__/" > .gitignore
+echo "*.pt" >> .gitignore
+echo "*.onnx" >> .gitignore
+echo "traffic_video.mp4" >> .gitignore
